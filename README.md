@@ -1,7 +1,3 @@
-## The source code has been made public on 18 May 2025.
-
----
-
 ## Experimental Environment
 
 - **CPU Frequency**: 3.0 GHz
@@ -51,5 +47,3 @@
 
 ### AIRCRAFT Dataset
 - λ = 0.01, γ = 0.1, μ = 0.1
-
----
